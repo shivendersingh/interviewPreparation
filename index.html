@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Preparation - Java Code</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f6f8;
+            color: #333;
+            display: flex;
+            min-height: 100vh;
+        }
+        nav {
+            width: 280px;
+            background: #1e293b;
+            color: #fff;
+            padding: 20px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+        }
+        nav h2 { margin-top: 0; font-size: 1.2rem; color: #38bdf8; }
+        nav ul { list-style: none; padding: 0; margin: 0; }
+        nav li { margin: 8px 0; }
+        nav a { color: #cbd5e1; text-decoration: none; font-size: 0.92rem; display: block; padding: 6px 10px; border-radius: 6px; }
+        nav a:hover { background: #334155; color: #fff; }
+        main { margin-left: 280px; padding: 30px; flex: 1; max-width: 100%; }
+        .file-section { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); margin-bottom: 30px; overflow: hidden; }
+        .file-header { background: #0f172a; color: #fff; padding: 15px 20px; font-weight: 600; font-size: 1rem; }
+        pre { margin: 0; padding: 20px; overflow-x: auto; background: #0d1117; }
+        code { font-family: 'Consolas', 'Monaco', 'Courier New', monospace; font-size: 0.9rem; line-height: 1.5; color: #c9d1d9; }
+        .top-link { display: inline-block; margin-top: 10px; color: #38bdf8; font-size: 0.85rem; }
+        @media (max-width: 768px) {
+            nav { width: 100%; position: relative; height: auto; }
+            main { margin-left: 0; }
+            body { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>Java Files</h2>
+        <ul>
+            <li><a href="#src-JavaBaseProgram-ExtractStartingWithOne-java">src/JavaBaseProgram/ExtractStartingWithOne.java</a></li>
+            <li><a href="#src-JavaBaseProgram-FibonacciSeries-java">src/JavaBaseProgram/FibonacciSeries.java</a></li>
+            <li><a href="#src-JavaBaseProgram-MaxSumConsecutive-java">src/JavaBaseProgram/MaxSumConsecutive.java</a></li>
+            <li><a href="#src-JavaBaseProgram-ReverseOfStringsinline-java">src/JavaBaseProgram/ReverseOfStringsinline.java</a></li>
+            <li><a href="#src-JavaBaseProgram-collections-java">src/JavaBaseProgram/collections.java</a></li>
+            <li><a href="#src-JavaBaseProgram-hashmapcurd-java">src/JavaBaseProgram/hashmapcurd.java</a></li>
+            <li><a href="#src-JavaBaseProgram-program-java">src/JavaBaseProgram/program.java</a></li>
+            <li><a href="#src-Lambdaexpression-java">src/Lambdaexpression.java</a></li>
+            <li><a href="#src-String-AddingtheCharacterInString-java">src/String/AddingtheCharacterInString.java</a></li>
+            <li><a href="#src-String-EvenLength-java">src/String/EvenLength.java</a></li>
+            <li><a href="#src-String-Pallindromreverseofstringquestion-java">src/String/Pallindromreverseofstringquestion.java</a></li>
+            <li><a href="#src-String-Replacingthecharacteratspecificindex-java">src/String/Replacingthecharacteratspecificindex.java</a></li>
+            <li><a href="#src-String-StringBuilderAndStringBuffer-java">src/String/StringBuilderAndStringBuffer.java</a></li>
+            <li><a href="#src-String-StringComparison-java">src/String/StringComparison.java</a></li>
+            <li><a href="#src-String-SubstringOccurrence-java">src/String/SubstringOccurrence.java</a></li>
+            <li><a href="#src-String-classdd-java">src/String/classdd.java</a></li>
+            <li><a href="#src-String-interview_string-java">src/String/interview_string.java</a></li>
+            <li><a href="#src-String-occuranceofwords-java">src/String/occuranceofwords.java</a></li>
+            <li><a href="#src-collection-List-java">src/collection/List.java</a></li>
+            <li><a href="#src-collection-MAPUnderstanding-java">src/collection/MAPUnderstanding.java</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Interview Preparation Java Code</h1>
+        <p>All Java source files from this project are displayed below for easy browsing.</p>
+        <section class="file-section" id="src-JavaBaseProgram-ExtractStartingWithOne-java">
+            <div class="file-header">src/JavaBaseProgram/ExtractStartingWithOne.java</div>
+            <pre><code>package JavaBaseProgram;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class ExtractStartingWithOne {
+	  public static void main(String[] args) {
+	        int[] a = {123, 900, 170, 12, 11, 677, 1334, 87};
+	        
+	        // List to store numbers starting with &#x27;1&#x27;
+	        List&lt;Integer&gt; result = new ArrayList&lt;&gt;();
+	        
+	        for (int num : a) {
+	            // Convert number to string to check the starting character
+	            String numStr = String.valueOf(num);
+	            
+	            // Check if the first character is &#x27;1&#x27;
+	            if (numStr.startsWith(&quot;1&quot;)) {
+	                result.add(num);
+	            }
+	        }
+	        
+	        // Print the result
+	        System.out.println(&quot;Numbers starting with &#x27;1&#x27;: &quot; + result);
+	    }
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-JavaBaseProgram-FibonacciSeries-java">
+            <div class="file-header">src/JavaBaseProgram/FibonacciSeries.java</div>
+            <pre><code> package JavaBaseProgram;
+
+public class FibonacciSeries {
+	public static void printFibonacci(int n) {
+        int first = 0, second = 1;
+        if (n &gt;= 1) {
+            System.out.print(first); // Print the first term
+        }
+        if (n &gt;= 2) {
+            System.out.print(&quot;, &quot; + second); // Print the second term
+        }
+        
+        // Generate remaining Fibonacci terms
+        for (int i = 3; i &lt;= n; i++) {
+            int next = first + second;
+            System.out.print(&quot;, &quot; + next);
+            first = second;
+            second = next;
+        }
+        System.out.println(); // Move to a new line after printing the series
+    }
+	public static void main(String[] args) {
+		
+		new FibonacciSeries().printFibonacci(8);
+	}
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-JavaBaseProgram-MaxSumConsecutive-java">
+            <div class="file-header">src/JavaBaseProgram/MaxSumConsecutive.java</div>
+            <pre><code>  package JavaBaseProgram;
+
+public class MaxSumConsecutive  {
+
+	public static void main(String[] args) {
+		int[] array = {34, 5, 78, 23, 67, 8};
+
+		// Initialize maxSum to the smallest possible value
+		int maxSum = Integer.MIN_VALUE;
+		int num1 = 0, num2 = 0;
+
+		// Loop through the array to find the sum of consecutive numbers
+		for (int i = 0; i &lt; array.length - 1; i++) {
+			int sum = array[i] + array[i + 1];
+
+			// Update maxSum if a higher sum is found
+			if (sum &gt; maxSum) {
+				maxSum = sum;
+				num1 = array[i];
+				num2 = array[i + 1];
+			}
+		System.out.println(i);
+		}
+
+		// Print the result
+		System.out.println(&quot;Max sum of two consecutive numbers is: &quot; + maxSum);
+		System.out.println(&quot;Numbers are: &quot; + num1 + &quot; and &quot; + num2);
+	}
+}
+
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-JavaBaseProgram-ReverseOfStringsinline-java">
+            <div class="file-header">src/JavaBaseProgram/ReverseOfStringsinline.java</div>
+            <pre><code>package JavaBaseProgram;
+
+public class ReverseOfStringsinline {
+
+	public static void main(String[] args) {
+		String str = &quot;my name is shivender singh&quot;;
+		StringBuilder strbuild = new StringBuilder();
+
+		for (int i = 0; i &lt; str.length(); i++) {
+			System.out.print(str.charAt(i));
+			strbuild.append(str.charAt(i));
+
+		}
+		System.out.println();
+
+		System.out.print(strbuild.reverse());
+		System.out.println();
+
+	}
+
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-JavaBaseProgram-collections-java">
+            <div class="file-header">src/JavaBaseProgram/collections.java</div>
+            <pre><code>package JavaBaseProgram;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.SortedSet;
+import java.util.TreeSet;
+
+public class collections {
+
+	public static void main(String[] args) {
+//Integer[] arrayOfIntegers = {5, 2, 8, 1, 3, 8, 2};
+//List&lt;Integer&gt; listOfIntegers = new ArrayList&lt;&gt;(Arrays.asList(arrayOfIntegers));
+//SortedSet&lt;Integer&gt; sortedSet = new TreeSet&lt;&gt;(listOfIntegers);
+//System.out.println(&quot;SortedSet: &quot; + sortedSet);
+String[] arrayOfStrings = { &quot;banana&quot;, &quot;apple&quot;, &quot;orange&quot;, &quot;banana&quot;, &quot;apple&quot;, &quot;grape&quot; };
+List&lt;String&gt; listOfStrings = new ArrayList&lt;&gt;(Arrays.asList(arrayOfStrings));
+SortedSet&lt;String&gt; sortedSet = new TreeSet&lt;&gt;(listOfStrings);
+System.out.println(&quot;SortedSet: &quot; + sortedSet);
+	}
+
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-JavaBaseProgram-hashmapcurd-java">
+            <div class="file-header">src/JavaBaseProgram/hashmapcurd.java</div>
+            <pre><code>package JavaBaseProgram;
+
+import java.util.HashMap;
+
+public class hashmapcurd {
+public static void main(String[] args) {
+	  // Create a HashMap
+    HashMap&lt;Integer, String&gt; map = new HashMap&lt;&gt;();
+
+    // CREATE: Add key-value pairs
+    map.put(1, &quot;Apple&quot;);
+    map.put(2, &quot;Banana&quot;);
+    map.put(3, &quot;Grapes&quot;);
+    System.out.println(&quot;After Creation: &quot; + map);
+
+    // READ: Get value by key
+    String fruit = map.get(1);
+    System.out.println(&quot;Value for key 1: &quot; + fruit);
+
+    // UPDATE: Modify the value associated with a key
+    map.put(2, &quot;Orange&quot;);
+    System.out.println(&quot;After Update: &quot; + map);
+
+    // DELETE: Remove a key-value pair
+    map.remove(3);
+    System.out.println(&quot;After Deletion: &quot; + map);
+}
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-JavaBaseProgram-program-java">
+            <div class="file-header">src/JavaBaseProgram/program.java</div>
+            <pre><code>package JavaBaseProgram;
+
+public class program {
+
+	public boolean palindrom(int num)
+	{
+		 int originalNumber = num; // Store the original number
+	        int reversedNumber = 0; // Variable to store the reversed number
+
+	        while (num &gt; 0) {
+	            int digit = num % 10; // Get the last digit
+	            reversedNumber = reversedNumber * 10 + digit; // Build the reversed number
+	            //num /= 10; // Remove the last digit from the original number
+	            num = num/10;
+	        }
+
+	        // Compare the original number with the reversed number
+	        return originalNumber == reversedNumber;
+	    }
+
+	public static void main(String[] args) {
+		
+			System.out.println(new program().palindrom(131));
+	}
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-Lambdaexpression-java">
+            <div class="file-header">src/Lambdaexpression.java</div>
+            <pre><code>public class Lambdaexpression {
+/*
+ * few things for lambada expression is must 
+ * it required interface
+ * and without inbuild method of comparision it can so the comparison
+ */
+	public static void main(String[] args) {
+
+		//Comparison comparison = (a, b) -&gt; a.compareTo(b);
+		
+//		IntegerComparison comparison = (a, b) -&gt; {
+//            if (a &gt; b) {
+//                System.out.println(true); // Print for demonstration
+//                return 1;
+//            } else if (a &lt; b) {
+//                System.out.println(false); // Print for demonstration
+//                return -1;
+//            } else {
+//                return 0;
+//            }
+//        };
+
+		
+//		IntegerComparison comparison = (a, b)  -&gt;(a&gt;b)?1:(a&lt;b)?-1:0;
+//		System.out.println(comparison.compare(5, 10));
+
+		// Using the lambda expression
+		//System.out.println(comparison.compare(&quot;BOB&quot;, &quot;charlie&quot;)); // Output: -32
+	}
+
+//	interface Comparison {
+//		int compare(String a, String b);
+//	}
+	interface IntegerComparison{
+		
+		 int compare(int a, int b);
+		 
+//if you have interface with conditonal logic to lambada expression it will give you the return type in
+// in result as well		 
+	}
+
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-AddingtheCharacterInString-java">
+            <div class="file-header">src/String/AddingtheCharacterInString.java</div>
+            <pre><code>	package String;
+
+public class AddingtheCharacterInString {
+
+	public String Adddingcharinstring(String str, char addchar){
+		 StringBuilder result = new StringBuilder();
+	       boolean firstEFound = false;
+
+	        for (int i = 0; i &lt; str.length(); i++) {
+	            char currentChar = str.charAt(i);
+	            result.append(currentChar);
+
+	            // Check if the current character is &#x27;e&#x27; and it&#x27;s the first occurrence
+	            if (currentChar == &#x27;e&#x27; &amp;&amp; !firstEFound) {
+	                result.append(&#x27;a&#x27;); // Add &#x27;a&#x27; after the first &#x27;e&#x27;
+	                firstEFound = true; // Mark the first &#x27;e&#x27; as found
+	            } 
+	        }
+
+	        return result.toString();
+
+	}
+	public static void main(String[] args) {
+		
+		System.out.println(new AddingtheCharacterInString().Adddingcharinstring(&quot;chandrshekher&quot;, &#x27;a&#x27;));	
+		
+	}
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-EvenLength-java">
+            <div class="file-header">src/String/EvenLength.java</div>
+            <pre><code>package String;
+
+public class EvenLength {
+
+	public void Evenoccuranceword(String str)
+	{
+		String[] strarray = str.split(&quot; &quot;);
+		for (String string : strarray) {
+			if(string.length()%2==0) {
+				System.out.println(&quot;Even:-&quot;+string);
+			}else {
+				System.out.println(string);
+			}
+		}
+	}
+	
+	public void Evenoccuranceinword(String str)
+	{
+		
+//		for (int i = 0; i &lt; str.length(); i++) {
+//			
+//			if (str.charAt(i)%2==0) {
+//				System.out.println(str.charAt(i));
+//			}
+//		}
+		  char[] charArray = str.toCharArray();
+		for (char ch : charArray) {
+	        // Check if the character&#x27;s ASCII value is even
+	        if (ch % 2 == 0) {
+	            System.out.println(ch);
+	        }
+	    }
+	}
+	
+	
+	
+		public static void main(String[] args) {
+		String str = &quot;shivender&quot;;
+		new EvenLength().Evenoccuranceinword(str);
+	}
+
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-Pallindromreverseofstringquestion-java">
+            <div class="file-header">src/String/Pallindromreverseofstringquestion.java</div>
+            <pre><code>package String;
+
+public class Pallindromreverseofstringquestion {
+
+	public boolean palindromstring(String str){
+		String checkpalindrom=str.toLowerCase();
+		int start =0;
+		int end=checkpalindrom.length()-1;
+		while(start&lt;end) {
+			if (checkpalindrom.charAt(start)!= checkpalindrom.charAt(end)) {
+				return false;
+			}
+			start++;
+			end--;
+		}
+		return true;
+	}
+	
+	public String reverseofastring(String str){
+		StringBuilder reversal = null;
+//		for (int i = str.length()-1; i&gt;=0; i--) {
+//		   rev= rev + str.charAt(i);
+//		}
+		StringBuilder rev = new StringBuilder(str);
+		reversal  = rev.reverse();
+		return reversal.toString();
+	}
+	public static void main(String[] args) {
+		
+	System.out.println(	new Pallindromreverseofstringquestion().reverseofastring(&quot;Rohanz&quot;));
+	System.out.println(new Pallindromreverseofstringquestion().palindromstring(&quot;Rohan&quot;));
+	System.out.println(new Pallindromreverseofstringquestion().palindromstring(&quot;121&quot;));
+	}
+	
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-Replacingthecharacteratspecificindex-java">
+            <div class="file-header">src/String/Replacingthecharacteratspecificindex.java</div>
+            <pre><code>package String;
+
+public class Replacingthecharacteratspecificindex {
+
+	public String Replacethecharacter(String str,int index, char newChar){
+
+		return str.substring(0, index) + newChar + str.substring(index + 1);
+	}
+	
+	public String Replaceoldcharwiththenewcharacter(String str,char oldchar, char newChar){
+
+		return str.replace(oldchar, newChar);
+	}
+	public static void main(String[] args) {
+		System.out.println(new Replacingthecharacteratspecificindex().Replaceoldcharwiththenewcharacter(&quot;pawar&quot;, &#x27;a&#x27;, &#x27;p&#x27;));
+				
+		System.out.println(&quot;rohan&quot;.indexOf(&#x27;a&#x27;, 0));
+			
+	} 
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-StringBuilderAndStringBuffer-java">
+            <div class="file-header">src/String/StringBuilderAndStringBuffer.java</div>
+            <pre><code>package String;
+
+public class StringBuilderAndStringBuffer {
+
+	public static void main(String[] args) {
+	
+		StringBuilder strbuild = new StringBuilder(&quot;Hello&quot;);
+		System.out.println(strbuild.substring(0, 2));
+		System.out.println(strbuild);
+		
+
+	}
+
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-StringComparison-java">
+            <div class="file-header">src/String/StringComparison.java</div>
+            <pre><code>package String;
+public class StringComparison {
+    public static void main(String[] args) {
+        // Input strings
+        String a = &quot;1325.263&quot;;
+        String b = &quot;1325.359&quot;;
+
+        // Convert to integers by truncating decimal parts
+        int intA = (int) Double.parseDouble(a);
+        int intB = (int) Double.parseDouble(b);
+//        int intA =  Integer.valueOf(a);
+//        int intB =  Integer.valueOf(b);
+        
+
+        // Check if they are equal
+        if (intA == intB) {
+            System.out.println(&quot;The integers are equal.&quot;);
+        } else {
+            System.out.println(&quot;The integers are not equal.&quot;);
+        }
+
+        // Print converted integers for reference
+        System.out.println(&quot;Converted intA: &quot; + intA);
+        System.out.println(&quot;Converted intB: &quot; + intB);
+    }
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-SubstringOccurrence-java">
+            <div class="file-header">src/String/SubstringOccurrence.java</div>
+            <pre><code>package String;
+
+public class SubstringOccurrence {
+    public static void main(String[] args) {
+        // Given string
+        String input = &quot;iphone10maciphone12airpodeiphone13&quot;;
+
+        // Substring to find
+        String substring = &quot;iphone&quot;;
+
+        // Initialize count and index
+        int count = 0;
+        int index = 0;
+
+        // Loop to find all occurrences of the substring
+        while ((index = input.indexOf(substring, index)) != -1) {
+            count++;
+            index++; // Move index forward to avoid overlapping matches
+        }
+
+        // Print the result
+        System.out.println(&quot;The substring \&quot;&quot; + substring + &quot;\&quot; occurs &quot; + count + &quot; times in the given string.&quot;);
+    }
+}
+
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-classdd-java">
+            <div class="file-header">src/String/classdd.java</div>
+            <pre><code>package String;
+
+public class classdd {
+	
+	public boolean p(String str) {
+		int startindex = 0;
+		int lastindex = str.length() - 1;
+		while (startindex &lt; lastindex) {
+			if (str.charAt(startindex) != str.charAt(lastindex)) {
+				return false;
+			}
+			startindex++;
+			lastindex--;
+		}
+		
+		return true;
+	}
+	public String r(String str) {
+		String rev =&quot;&quot;;
+		for (int i = str.length()-1; i &gt;=0; i--) {
+			rev = rev + String.valueOf(str.charAt(i));
+		}
+		return rev;
+		
+	}
+	public static void main(String[] args) {
+		String str = &quot;Rohan&quot;;
+		System.out.println(new classdd().r(str));
+		
+	}
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-interview_string-java">
+            <div class="file-header">src/String/interview_string.java</div>
+            <pre><code>package String;
+
+public class interview_string {
+
+	public static void main(String[] args) {
+	
+		 String str = &quot;abc!@#xyz%^123456&quot;;
+	        
+	        // Strings to store separated values
+	        StringBuilder letters = new StringBuilder();
+	        StringBuilder specialChars = new StringBuilder();
+	        StringBuilder digits = new StringBuilder();
+	        
+	        // Iterate through each character in the string
+	        for (int i = 0; i &lt; str.length(); i++) {
+	            char ch = str.charAt(i);
+	            
+	            // Check if the character is a letter
+	            if (Character.isLetter(ch)) {
+	                letters.append(ch);
+	            }
+	            // Check if the character is a digit
+	            else if (Character.isDigit(ch)) {
+	                digits.append(ch);
+	            }
+	            // Otherwise, it&#x27;s a special character
+	            else {
+	                specialChars.append(ch);
+	            }
+	        }
+	        
+	        // Print the separated strings
+	        System.out.println(&quot;Letters: &quot; + letters);
+	        System.out.println(&quot;Special Characters: &quot; + specialChars);
+	        System.out.println(&quot;Digits: &quot; + digits);
+
+	}
+
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-String-occuranceofwords-java">
+            <div class="file-header">src/String/occuranceofwords.java</div>
+            <pre><code>package String;
+
+import java.util.HashMap;
+
+public class occuranceofwords {
+
+	public void occuranceofstring(String str) {
+		
+
+	public void findthedublicateword(String str) {
+
+		HashMap&lt;Character, Integer&gt; mapstr = new HashMap&lt;&gt;();
+		for (char ch : str.toCharArray()) {
+			mapstr.put(ch, mapstr.getOrDefault(ch, 0) + 1);
+		}
+		System.out.println(mapstr.keySet());
+		
+		for(char ch: mapstr.keySet()) {
+			if(mapstr.get(ch)&gt;1) {
+				System.out.println(ch);
+			}
+		}
+	}
+
+	public static void main(String[] args) {
+
+		occuranceofwords obj = new occuranceofwords();
+		obj.findthedublicateword(&quot;shivender&quot;);
+		
+	}
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-collection-List-java">
+            <div class="file-header">src/collection/List.java</div>
+            <pre><code>package collection;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.LinkedHashSet;
+import java.util.Set;
+
+public class List {
+
+	public static void main(String[] args) {
+
+		String[] arrayofstring = { &quot;urmila&quot;, &quot;shivender&quot;, &quot;singh&quot;, &quot;Girija&quot;, &quot;ShivMangal&quot;, &quot;Neelender&quot;, &quot;singh&quot; };
+
+		java.util.List&lt;String&gt; lis = new ArrayList&lt;&gt;(Arrays.asList(arrayofstring));
+
+		Set&lt;String&gt; seen = new HashSet&lt;&gt;();
+		Set&lt;String&gt; dublicates = new LinkedHashSet();
+		int count = 0;
+		for (String string : lis) {
+			if (seen.add(string)) {
+				dublicates.add(string);
+				count++;
+			}
+
+		}
+		System.out.println(dublicates +&quot; &quot;+count);
+//		for (String string : lis) {
+//			System.out.println(string);
+//		}
+
+	}
+
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+        <section class="file-section" id="src-collection-MAPUnderstanding-java">
+            <div class="file-header">src/collection/MAPUnderstanding.java</div>
+            <pre><code>package collection;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+public class MAPUnderstanding {
+
+	
+	public static void main(String[] args) {
+		char[] arrayofchar =  {&#x27;a&#x27;,&#x27;b&#x27;,&#x27;a&#x27;,&#x27;c&#x27;,&#x27;d&#x27;,&#x27;a&#x27;,&#x27;a&#x27;,&#x27;b&#x27;,&#x27;a&#x27;,&#x27;c&#x27;,&#x27;d&#x27;,&#x27;a&#x27;};
+		List&lt;Character&gt; lischar = new ArrayList&lt;&gt;();
+		for(char c : arrayofchar) {
+			lischar.add(c);
+		}
+		Map&lt;Character, Integer&gt; freq =  new HashMap&lt;&gt;();
+		for (Character character : lischar) {
+			freq.put(character, freq.getOrDefault(character, 0) + 1);
+		}
+	
+		System.out.println(freq);
+	}
+}
+</code></pre>
+            <a class="top-link" href="#">Back to top</a>
+        </section>
+    </main>
+</body>
+</html>
