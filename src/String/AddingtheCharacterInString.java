@@ -1,8 +1,8 @@
-package String;
+	package String;
 
 public class AddingtheCharacterInString {
 
-	public String Adddingcharinstring(String str, int indexwhereyouwantaddthecharacter, char addchar){
+	public String Adddingcharinstring(String str, char addchar){
 		 StringBuilder result = new StringBuilder();
 	       boolean firstEFound = false;
 
@@ -14,7 +14,7 @@ public class AddingtheCharacterInString {
 	            if (currentChar == 'e' && !firstEFound) {
 	                result.append('a'); // Add 'a' after the first 'e'
 	                firstEFound = true; // Mark the first 'e' as found
-	            }
+	            } 
 	        }
 
 	        return result.toString();
@@ -22,7 +22,7 @@ public class AddingtheCharacterInString {
 	}
 	public static void main(String[] args) {
 		
-		System.out.println(new AddingtheCharacterInString().Adddingcharinstring("chandrshekhar", 6, 'a'));	
+		System.out.println(new AddingtheCharacterInString().Adddingcharinstring("chandrshekher", 'a'));	
 		
 	}
 }

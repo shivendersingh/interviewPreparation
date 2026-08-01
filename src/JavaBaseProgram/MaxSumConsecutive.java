@@ -1,4 +1,4 @@
-package JavaBaseProgram;
+  package JavaBaseProgram;
 
 public class MaxSumConsecutive  {
 
@@ -19,6 +19,7 @@ public class MaxSumConsecutive  {
 				num1 = array[i];
 				num2 = array[i + 1];
 			}
+		System.out.println(i);
 		}
 
 		// Print the result

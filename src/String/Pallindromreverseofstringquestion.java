@@ -28,6 +28,8 @@ public class Pallindromreverseofstringquestion {
 	public static void main(String[] args) {
 		
 	System.out.println(	new Pallindromreverseofstringquestion().reverseofastring("Rohanz"));
+	System.out.println(new Pallindromreverseofstringquestion().palindromstring("Rohan"));
+	System.out.println(new Pallindromreverseofstringquestion().palindromstring("121"));
 	}
 	
 }

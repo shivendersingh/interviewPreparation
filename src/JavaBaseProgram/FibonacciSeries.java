@@ -1,4 +1,4 @@
-package JavaBaseProgram;
+ package JavaBaseProgram;
 
 public class FibonacciSeries {
 	public static void printFibonacci(int n) {
@@ -21,6 +21,6 @@ public class FibonacciSeries {
     }
 	public static void main(String[] args) {
 		
-		new FibonacciSeries().printFibonacci(3);
+		new FibonacciSeries().printFibonacci(8);
 	}
 }

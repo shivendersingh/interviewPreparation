@@ -16,5 +16,5 @@ public class Replacingthecharacteratspecificindex {
 				
 		System.out.println("rohan".indexOf('a', 0));
 			
-	}
+	} 
 }

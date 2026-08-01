@@ -9,10 +9,9 @@ public class program {
 
 	        while (num > 0) {
 	            int digit = num % 10; // Get the last digit
-	            System.out.println(digit);
 	            reversedNumber = reversedNumber * 10 + digit; // Build the reversed number
-	            num /= 10; // Remove the last digit from the original number
-	            System.out.println("value:-"+ num);
+	            //num /= 10; // Remove the last digit from the original number
+	            num = num/10;
 	        }
 
 	        // Compare the original number with the reversed number
